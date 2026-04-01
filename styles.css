@@ -1,0 +1,299 @@
+@font-face {
+  font-family: helveticaNeue;
+  src: url(../fonts/HelveticaNeueMedium.otf);
+}
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+html, body {
+ height: 100%
+}
+h1, h2, h3, h4, h5, h6, p {
+ margin-bottom: 16px
+}
+nav{
+    width: 100%;
+    height: 150px;
+    background-color:#CDF0FA ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+}
+.logo{
+    background-image: url(../images/laLogo.png);
+    height: 115px;
+    width: 180px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+nav .links a.active{
+    color: white;
+    text-shadow:  2px 2px 2px #000000;
+}
+
+nav .links a{
+    padding-right: 50px;
+    text-decoration: none;
+    font-size: 30px;
+    color: black;
+    font-family: helveticaNeue;
+    font-weight: bold;
+}
+.hero{
+    background-image: url(../images/landscapePainting.jpg);
+    width: 100%;
+    height: 700px;
+    /* background-position: center; */
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.heroParagraph{
+    font-size: 100px;
+    background-color:  rgba(222, 210, 217, .7);
+    width: 1000px;
+    height: 200px;
+    text-align: center;
+    padding-top: 55px;
+    font-family: helveticaNeue;
+    font-style: italic;
+}
+.aboutContent{
+    background-color: #DED1DA;
+    width: 100%;
+    min-height: 800px;
+   display: flex;
+   padding-top: 75px;
+   /* justify-content: space-between; */
+}
+.aboutImages{
+    padding-left: 250px;
+    padding-bottom: 95px;
+}
+.imageOne{
+    background-image: url(../images/kidPic.jpg);
+    height: 380px;
+    width: 380px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-bottom: 50px;
+    
+    
+    
+}
+.imageTwo{
+    background-image: url(../images/kyoko.JPEG);
+    height: 380px;
+    width: 380px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+.aboutText{
+    /* background-color: blueviolet; */
+    height: 800px;
+    width: 550px;
+    padding: 0px;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    font-family: helveticaNeue;
+    font-weight: lighter;
+    
+}
+.contactContent{
+    background-color: #DED1DA;
+    width: 100%;
+    min-height: 800px;
+   /* display: flex; */
+   padding-top: 75px;}
+
+.contactText{
+    /* background-color: blueviolet; */
+    height: 100px;
+    width: 1000px;
+    padding: 0px;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    text-align: center;
+    font-family: helveticaNeue;}
+   
+    .contactForm{
+/* background-color: brown; */
+width: 1000px;
+height: 400px;
+margin: 0 auto;
+}
+.contactForm label{
+    display: block;
+    font-size: 28px;
+    font-family: helveticaNeue;
+}
+.contactForm input{
+    display: block;
+    height: 80px;
+    width: 1000px;
+    margin: 0 auto;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    border: 7px solid #A08996;
+}
+.contactForm .submitButton{
+    background-color: #A18997;
+    font-size: 28px;
+    font-family: helveticaNeue;
+    color: #fff;
+    width: 350px;
+    border-radius: 50px;
+    font-weight: bold;
+}
+.projectsContent{
+    background-color: #DED1DA;
+    width: 100%;
+    min-height: 3370px;
+padding-top: 75px;
+justify-content: center;
+    align-items: center;
+}
+
+.eyesPainting{
+    background-image: url(../images/Eyes\ digital\ painting\ final\ draft.jpg);
+    height: 400px;
+    width: 1100px;
+      background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0 auto;
+    padding-top: 75px;
+}
+ p.imageDescription{
+       font-family: helveticaNeue;
+text-align: center;
+padding-top: 10px;
+    }
+
+.adAndCrest{
+    display: flex;
+    margin: 0 auto;
+    padding-top: 75px;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    
+
+}  
+.ad{
+    background-image: url(../images/Advertisement\ final\ draft.jpg);
+    height: 400px;
+    width: 500px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-right: 10px;
+    
+}  
+.crest{
+    background-image: url(../images/crest.png);
+     height: 500px;
+    width: 450px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+.adAndCrestText{
+    display: flex;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 320px 75px;
+    
+}  
+
+.landscapePainting{
+        background-image: url(../images/landscapePainting.jpg);
+        width: 979px;
+        height: 704px;
+         background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0 auto;
+    padding-top: 75px;
+    }
+  
+.personalLogos{
+    background-image: url(../images/logosPortfolio.png);
+   
+          width: 830px;
+        height: 450px;
+         background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0 auto;
+    margin-top: 75px;
+    margin-bottom: 10px;
+    }
+    .petPainting{
+        background-image: url(../images/INDYPAINT.jpeg);
+        height: 700px;
+        width: 570px;
+     background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0 auto;
+    margin-top: 75px;
+    margin-bottom: 10px;
+    }
+    .designAndSpider{
+    display: flex;
+    margin: 0 auto;
+    padding-top: 75px;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    
+
+}  
+.designChart{
+    background-image: url(../images/Design\ Chart\ NEW.jpg);
+    height: 700px;
+    width: 420px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-right: -80px;
+    
+}  
+.spider{
+    background-image: url(../images/LAnderson_ColorPainting3.jpg);
+     height: 700px;
+    width: 500px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-right: -20px
+    
+}
+.designAndSpiderText{
+    display: flex;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 320px 75px;
+    
+}  
+    
+   
